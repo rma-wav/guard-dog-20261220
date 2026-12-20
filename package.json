@@ -1,0 +1,1 @@
+{"description":"A proud guard dog spotlights a raccoon raiding the cookie jar while holding the loot sack open. One wordless 1024x1024 PNG, drawn by a dependency-free program.","engines":{"node":">=22"},"license":"MIT","name":"guard-dog-20261220","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
